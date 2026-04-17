@@ -1,16 +1,25 @@
-# React + Vite
+# ABG Insight
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**ICU Clinical Decision Support Prototype**
 
-Currently, two official plugins are available:
+An interactive web app that interprets Arterial Blood Gas (ABG) reports and provides clinical suggestions for ICU teams. Built as a prototype to demonstrate how lightweight tooling can augment bedside decision-making.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> ⚠️ **Disclaimer:** This is a prototype for demonstration purposes only. It is **not** a medical device and must not be used for actual clinical decisions. All outputs require validation by a treating physician.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Manual ABG Entry** — Input pH, pCO₂, pO₂, HCO₃⁻, Base Excess, Lactate, FiO₂, and SpO₂ values to receive instant interpretation.
+- **Load Demo** — One-click populate with a sample post-CABG case to see the full analysis pipeline.
+- **Clinical Interpretation Engine** — Automatically identifies:
+  - Primary acid-base disorder (respiratory/metabolic acidosis, alkalosis, mixed, compensated)
+  - Estimated Anion Gap with MUDPILES hint when elevated
+  - P/F Ratio and ARDS severity classification
+  - A-a Gradient
+  - Lactate severity (tissue hypoperfusion alerts)
+  - Base Excess flags
+- **Clinical Suggestions** — Context-aware recommendations for ventilator adjustments, fluid resuscitation, prone positioning, and critical escalations.
+- **Trends Dashboard** — Mock patient cohort with historical ABG timelines, sparkline charts, trend arrows, and status pills for at-a-glance monitoring.
+- **Color-coded Severity** — Normal, low, high, and critical states visually distinct throughout the UI.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
